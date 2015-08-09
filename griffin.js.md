@@ -30,3 +30,8 @@ Axis Options:
 * Drawing Coordinates(Where to draw?)
 * Color
 * Font and Font-size
+
+***
+
+DataSource:
+* Converts to chart specific data objects
